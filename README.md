@@ -4,9 +4,6 @@
 # Hello World 👋
 
 I'm a software engineer specializing in backend development and distributed systems, with a focus on .NET and C#.
-Every now and then I publish something, it's my small way of giving back to the community that has taught me so much.
-[Blog](https://medium.com/@gabrieletronchin)
-
 
 ## What You'll Find Here
 
