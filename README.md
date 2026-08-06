@@ -1,6 +1,3 @@
-![](assets/header.jpg)
-![](https://komarev.com/ghpvc/?username=gabrieletronchin&color=green)
-
 # Hello World 👋
 
 I'm a software engineer specializing in backend development and distributed systems, with a focus on .NET and C#.
@@ -17,3 +14,4 @@ Over time it became the place where I:
 - **Stay sharp** keeping a hands-on approach is how I stay current
 
 Most repositories here are side projects, spikes, or prototypes. Some are polished, some are intentionally rough.
+![](https://komarev.com/ghpvc/?username=gabrieletronchin&color=green)
